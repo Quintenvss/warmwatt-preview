@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ground -->
+  <line x1="20" y1="320" x2="500" y2="320" stroke="#2E3D35" stroke-width="2"/>
+  <!-- house -->
+  <path d="M120 320 V170 L250 70 L380 170 V320" stroke="#2E3D35" stroke-width="3"/>
+  <path d="M105 182 L250 60 L395 182" stroke="#2E3D35" stroke-width="3"/>
+  <!-- solar panels on roof -->
+  <path d="M282 92 L338 136 M300 84 L356 128 M282 92 L300 84 M338 136 L356 128" stroke="#2E3D35" stroke-width="2"/>
+  <path d="M291 88 L347 132" stroke="#2E3D35" stroke-width="1.5"/>
+  <!-- windows -->
+  <rect x="150" y="200" width="56" height="44" rx="4" stroke="#2E3D35" stroke-width="2"/>
+  <line x1="178" y1="200" x2="178" y2="244" stroke="#2E3D35" stroke-width="1.5"/>
+  <rect x="294" y="200" width="56" height="44" rx="4" stroke="#2E3D35" stroke-width="2"/>
+  <line x1="322" y1="200" x2="322" y2="244" stroke="#2E3D35" stroke-width="1.5"/>
+  <!-- door -->
+  <rect x="226" y="250" width="48" height="70" rx="4" stroke="#2E3D35" stroke-width="2"/>
+  <!-- glowing core -->
+  <circle cx="250" cy="158" r="30" fill="#F2994A" fill-opacity="0.18" stroke="none"/>
+  <circle cx="250" cy="158" r="16" fill="#F2994A" stroke="none"/>
+  <!-- outdoor unit -->
+  <rect x="408" y="262" width="74" height="58" rx="6" stroke="#2E3D35" stroke-width="2"/>
+  <circle cx="436" cy="291" r="17" stroke="#2E3D35" stroke-width="2"/>
+  <line x1="436" y1="276" x2="436" y2="306" stroke="#2E3D35" stroke-width="1.5"/>
+  <line x1="421" y1="291" x2="451" y2="291" stroke="#2E3D35" stroke-width="1.5"/>
+  <line x1="464" y1="276" x2="474" y2="276" stroke="#2E3D35" stroke-width="1.5"/>
+  <line x1="464" y1="284" x2="474" y2="284" stroke="#2E3D35" stroke-width="1.5"/>
+  <!-- EV charger -->
+  <rect x="44" y="250" width="30" height="50" rx="5" stroke="#2E3D35" stroke-width="2"/>
+  <line x1="59" y1="300" x2="59" y2="320" stroke="#2E3D35" stroke-width="2"/>
+  <path d="M74 270 C 92 270, 96 300, 112 300" stroke="#2E3D35" stroke-width="1.5"/>
+  <!-- battery inside -->
+  <rect x="158" y="272" width="30" height="44" rx="4" stroke="#2E3D35" stroke-width="2"/>
+  <line x1="166" y1="268" x2="180" y2="268" stroke="#2E3D35" stroke-width="2"/>
+  <!-- dashed glow connections -->
+  <path d="M266 158 C 330 160, 380 230, 408 280" stroke="#F2994A" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M234 162 C 200 190, 180 240, 173 272" stroke="#F2994A" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M250 142 C 260 120, 290 112, 312 112" stroke="#F2994A" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M236 170 C 150 200, 90 230, 72 256" stroke="#F2994A" stroke-width="2" stroke-dasharray="4 6"/>
+</svg>

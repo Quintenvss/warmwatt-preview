@@ -1,0 +1,3 @@
+# Concept: deze site is nog niet live. Elke pagina heeft een noindex-metatag.
+User-agent: *
+Disallow:
